@@ -63,7 +63,7 @@ npm start
 
 # Environment
 ## ng-memo
-* Scafolding: [generator-gulp-angular](https://github.com/Swiip/generator-gulp-angular) with [yeoman](http://yeoman.io/)
+* Scaffolding: [generator-gulp-angular](https://github.com/Swiip/generator-gulp-angular) with [yeoman](http://yeoman.io/)
 * Core Framework: [AngularJS v1.4.2](https://www.angularjs.org/)
 * Router: [UI Router](https://angular-ui.github.io/ui-router/site/)
 * Task Runner: [Gulp](http://gulpjs.com/)
