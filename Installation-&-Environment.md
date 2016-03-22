@@ -1,4 +1,5 @@
-# ng-memo
+# Installation
+## ng-memo
 ng-memo는 Node.js를 필요로 합니다. 따라서 Node.js가 설치되지 않았다면 [다운로드 페이지](https://nodejs.org/en/download/)에서 먼저 Node.js를 설치해주세요. 버전은 v5(stable)이상을 권장합니다.
 
 Node.js가 설치되었으면 다음과 같이 gulp와 bower를 설치해주세요.
@@ -23,8 +24,8 @@ gulp serve
 
 마지막으로 브라우저에서 `http://localhost:3000/`으로 이동해 실행을 확인할 수 있습니다.
 
-# ng-memo-server
-ng-memo를 로컬에서 정상적으로 테스트하기 위해서는 ng-memo-server가 필요합니다.
+## ng-memo-server
+ng-memo를 로컬에서 정상적으로 테스트하기 위해서는 [ng-memo-server](https://github.com/HyunSeob/ng-memo-server)가 필요합니다.
 
 먼저, ng-memo-server는 관계형 데이터베이스를 필요로 합니다. [sequelize.js](http://docs.sequelizejs.com/en/latest/)를 ORM으로 사용하므로 이론상 sequelize.js가 공식적으로 지원하는 PostgreSQL, MySQL, MariaDB, SQLite, MSSQL을 모두 사용할 수 있지만 현재까지는 MariaDB에서만 실행되었으므로 [MariaDB](https://mariadb.org/) 설치를 권장합니다.
 
@@ -59,3 +60,19 @@ CREATE DATABASE ngmemo;
 ```
 npm start
 ```
+
+# Environment
+## ng-memo
+* Scafolding: [generator-gulp-angular](https://github.com/Swiip/generator-gulp-angular) with [yeoman](http://yeoman.io/)
+* Core Framework: [AngularJS v1.4.2](https://www.angularjs.org/)
+* Router: [UI Router](https://angular-ui.github.io/ui-router/site/)
+* Task Runner: [Gulp](http://gulpjs.com/)
+* HTML Preprocessor: [Jade(Pug)](http://jade-lang.com/)
+* CSS Preprocessor: [Sass](http://www.sass-lang.com/)(node-sass)
+* JS Preprocessor: ES2015 with [Babel](https://babeljs.io/)
+* Lint: [ESLint](http://eslint.org/)
+
+### ng-memo-server
+* Core Framework: [Express.js](http://expressjs.com/)
+* ORM: [Sequelize.js](http://docs.sequelizejs.com/en/latest/)
+* Database: [MariaDB](https://mariadb.org/)
