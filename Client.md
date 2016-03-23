@@ -51,12 +51,12 @@ root(/)
 
 #### ContenteditableDirective
 `contenteditable` 요소에 `ng-model`을 사용하게 되면 자동으로 데이터가 바인딩되지 않으므로 수동으로 바인딩하는 디렉티브입니다.
-- Restrict: `A`
+- Restrict: Attribute only
 - Require: `ng-model`
 
 #### LabelHandlerDirective
 유저가 입력한 키코드를 확인하여 편하게 라벨을 입력하도록 돕는 디렉티브입니다. `enter-key`로 엔터나 탭키가 눌렸을 때, `delete-key`로 delete키가 눌렸을 때의 이벤트를 정의할 수 있습니다.
-- Restrict: `A`
+- Restrict: Attribute only
 - Scope: `=labels`, `=ngModel`, `&enterKey`, `&deleteKey`
 
 ### Resources
