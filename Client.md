@@ -182,3 +182,4 @@ Label의 이름을 변경할 때 나타나는 Dialog의 템플릿입니다.(기�
 - [Font Awesome](http://fortawesome.github.io/Font-Awesome/)
 - [angular-scroll](https://github.com/oblador/angular-scroll)
 - [ngDialog](https://github.com/likeastore/ngDialog)
+- [angular-toastr](https://github.com/Foxandxss/angular-toastr)
