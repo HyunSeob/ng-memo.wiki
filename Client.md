@@ -177,7 +177,7 @@ Label의 이름을 변경할 때 나타나는 Dialog의 템플릿입니다.(기�
 기본적으로 placeholder를 지원하지 않는 `contenteditable` 요소에 포함하면 `placeholder` attribute를 사용할 수 있습니다.
 
 ## External Libraries
-외부 라이브러리는 매뉴얼을 참고하세요.
+외부 라이브러리는 제공되는 공식 매뉴얼을 참고하세요.
 - [moment.js](http://momentjs.com)
 - [Font Awesome](http://fortawesome.github.io/Font-Awesome/)
 - [angular-scroll](https://github.com/oblador/angular-scroll)
